@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Kuzmetr</string>
+    <string name="app_subtitle">Шумомер в реальном времени</string>
+
+    <!-- Permission prompt -->
+    <string name="permission_title">Нужен доступ к микрофону</string>
+    <string name="permission_explanation">Микрофон используется только для измерения уровня шума. Аудио никуда не записывается и не передаётся.</string>
+    <string name="permission_grant">Разрешить</string>
+
+    <!-- Buttons -->
+    <string name="btn_start">Старт</string>
+    <string name="btn_stop">Стоп</string>
+
+    <!-- Stats -->
+    <string name="stat_min">Мин</string>
+    <string name="stat_avg">Сред</string>
+    <string name="stat_max">Макс</string>
+
+    <!-- Zones -->
+    <string name="zone_safe">Тихо</string>
+    <string name="zone_moderate">Умеренно</string>
+    <string name="zone_loud">Громко</string>
+    <string name="zone_danger">Опасно</string>
+
+    <!-- Warning overlay -->
+    <string name="warning_overlay_text">ТИШЕ!</string>
+    <string name="warning_overlay_text_spy">РОДИНА\nСЛЫШИТ</string>
+    <string name="voice_phrase_quiet">ТИШЕ!</string>
+    <string name="voice_phrase_quiet_damn">ТИШЕ, БЛЯ!</string>
+    <string name="voice_phrase_tires">ТИШЕ! Шелест шин проезжающих машин!</string>
+    <string name="voice_phrase_meatbag">ЗАЕБАЛ ОРАТЬ, КОЖАННЫЙ МЕШОК!</string>
+    <string name="voice_phrase_beast">Тише! Не ори, скотина!</string>
+    <string name="voice_phrase_motherland">Родина слышит!</string>
+    <string name="voice_phrase_spy">Пиздабол находка для шпиона!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_threshold_title">Порог предупреждения</string>
+    <string name="settings_threshold_hint">Свайпом выбери уровень dB для срабатывания предупреждения.</string>
+    <string name="settings_detection_title">Режим определения</string>
+    <string name="settings_detection_smart">Умный голос</string>
+    <string name="settings_detection_simple">Простой dB</string>
+    <string name="settings_detection_smart_hint">Срабатывает на длительный голос выше общего фона.</string>
+    <string name="settings_detection_simple_hint">Срабатывает сразу, когда показанный dB выше порога.</string>
+    <string name="settings_voice_volume_title">Громкость голоса</string>
+    <string name="settings_voice_volume_min">0.0</string>
+    <string name="settings_voice_volume_max">системный максимум</string>
+    <string name="settings_voice_volume_value">%.2fx</string>
+    <string name="settings_voice_preview">Проверить голос</string>
+    <string name="settings_warnings_enabled">Баннеры предупреждений</string>
+    <string name="settings_voice_enabled">Голосовые предупреждения</string>
+    <string name="settings_censored_mode">Цензурный режим</string>
+</resources>

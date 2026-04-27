@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Kuzmetr</string>
+    <string name="app_subtitle">Real-time noise meter</string>
+
+    <!-- Permission prompt -->
+    <string name="permission_title">Microphone access required</string>
+    <string name="permission_explanation">We use the microphone only to measure ambient noise. Audio is never recorded or sent anywhere.</string>
+    <string name="permission_grant">Grant access</string>
+
+    <!-- Buttons -->
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+
+    <!-- Stats -->
+    <string name="stat_min">Min</string>
+    <string name="stat_avg">Avg</string>
+    <string name="stat_max">Max</string>
+
+    <!-- Zones -->
+    <string name="zone_safe">Quiet</string>
+    <string name="zone_moderate">Moderate</string>
+    <string name="zone_loud">Loud</string>
+    <string name="zone_danger">Danger</string>
+
+    <!-- Warning overlay -->
+    <string name="warning_overlay_text">QUIETER!</string>
+    <string name="warning_overlay_text_spy">THE MOTHERLAND\nIS LISTENING</string>
+    <string name="voice_phrase_quiet">QUIET!</string>
+    <string name="voice_phrase_quiet_damn">KEEP IT DOWN!</string>
+    <string name="voice_phrase_tires">QUIET! The whisper of passing tires!</string>
+    <string name="voice_phrase_meatbag">STOP YELLING, MEATBAG!</string>
+    <string name="voice_phrase_beast">Quiet down, you animal!</string>
+    <string name="voice_phrase_motherland">The motherland is listening!</string>
+    <string name="voice_phrase_spy">A loudmouth is the best friend of spies!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_threshold_title">Warning threshold</string>
+    <string name="settings_threshold_hint">Swipe to pick the dB level for warnings.</string>
+    <string name="settings_detection_title">Detection mode</string>
+    <string name="settings_detection_smart">Smart voice</string>
+    <string name="settings_detection_simple">Simple dB</string>
+    <string name="settings_detection_smart_hint">Triggers on sustained voice above the background.</string>
+    <string name="settings_detection_simple_hint">Triggers immediately when the shown dB crosses the threshold.</string>
+    <string name="settings_voice_volume_title">Voice volume</string>
+    <string name="settings_voice_volume_min">0.0</string>
+    <string name="settings_voice_volume_max">system max</string>
+    <string name="settings_voice_volume_value">%.2fx</string>
+    <string name="settings_voice_preview">Preview voice</string>
+    <string name="settings_warnings_enabled">Warning banners</string>
+    <string name="settings_voice_enabled">Voice warnings</string>
+    <string name="settings_censored_mode">Censored mode</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#FF07070C</color>
+    <color name="bg_surface">#FF101019</color>
+    <color name="neon_cyan">#FF00F0FF</color>
+    <color name="neon_magenta">#FFFF2EC4</color>
+    <color name="zone_safe">#FF21F0A0</color>
+    <color name="zone_moderate">#FFFFD23D</color>
+    <color name="zone_loud">#FFFF8A2A</color>
+    <color name="zone_danger">#FFFF3D6E</color>
+</resources>
