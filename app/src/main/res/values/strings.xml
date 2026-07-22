@@ -3,9 +3,9 @@
     <string name="app_subtitle">Real-time noise meter</string>
 
     <!-- Permission prompt -->
-    <string name="permission_title">Microphone access required</string>
+    <string name="permission_title">Microphone needed</string>
     <string name="permission_explanation">We use the microphone only to measure ambient noise. Audio is never recorded or sent anywhere.</string>
-    <string name="permission_grant">Grant access</string>
+    <string name="permission_grant">Allow microphone</string>
 
     <!-- Buttons -->
     <string name="btn_start">Start</string>
@@ -35,6 +35,9 @@
 
     <!-- Settings -->
     <string name="settings_title">Settings</string>
+    <string name="settings_language_title">App language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_hint">At first launch the app follows your system language. If it is unsupported, English is used.</string>
     <string name="settings_threshold_title">Warning threshold</string>
     <string name="settings_threshold_hint">Swipe to pick the dB level for warnings.</string>
     <string name="settings_detection_title">Detection mode</string>
@@ -47,7 +50,22 @@
     <string name="settings_voice_volume_max">system max</string>
     <string name="settings_voice_volume_value">%.2fx</string>
     <string name="settings_voice_preview">Preview voice</string>
+    <string name="settings_voice_type_title">TTS voice</string>
+    <string name="settings_voice_type_default">System default</string>
+    <string name="settings_voice_type_unavailable">This device did not expose a list of separate TTS voices.</string>
+    <string name="settings_keep_screen_on">Keep screen on</string>
     <string name="settings_warnings_enabled">Warning banners</string>
     <string name="settings_voice_enabled">Voice warnings</string>
     <string name="settings_censored_mode">Censored mode</string>
+    <string name="paywall_missing_sdk_key">Adapty SDK key is not configured.</string>
+    <string name="paywall_missing_placement">Adapty placement ID is not configured.</string>
+    <string name="paywall_loading_error">Could not load the paywall.</string>
+    <string name="settings_rate_app_title">Rate app</string>
+    <string name="settings_rate_app_subtitle">Leave a review in Google Play or contact support.</string>
+    <string name="settings_rate_app_action">Rate app</string>
+    <string name="review_dialog_title">Are you enjoying Kuzmetr?</string>
+    <string name="review_dialog_positive">Yes, rate it</string>
+    <string name="review_dialog_negative">Contact support</string>
+    <string name="review_dialog_later">Later</string>
+    <string name="support_email_subject">Kuzmetr support</string>
 </resources>

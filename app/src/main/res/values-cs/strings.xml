@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Kuzmetr</string>
+    <string name="app_subtitle">Měřič hluku v reálném čase</string>
+
+    <string name="permission_title">Je vyžadován přístup k mikrofonu</string>
+    <string name="permission_explanation">Mikrofon používáme pouze k měření okolního hluku. Zvuk se nikdy nenahrává ani nikam neodesílá.</string>
+    <string name="permission_grant">Povolit mikrofon</string>
+
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+
+    <string name="stat_min">Min</string>
+    <string name="stat_avg">Prům</string>
+    <string name="stat_max">Max</string>
+
+    <string name="zone_safe">Ticho</string>
+    <string name="zone_moderate">Střední</string>
+    <string name="zone_loud">Hlasité</string>
+    <string name="zone_danger">Nebezpečí</string>
+
+    <string name="warning_overlay_text">TIŠEJI!</string>
+    <string name="warning_overlay_text_spy">VLAST\nPOSLOUCHÁ</string>
+    <string name="voice_phrase_quiet">TIŠE!</string>
+    <string name="voice_phrase_quiet_damn">ZTIŠ SE!</string>
+    <string name="voice_phrase_tires">TIŠE! Šelest projíždějících pneumatik!</string>
+    <string name="voice_phrase_meatbag">PŘESTAŇ ŘVÁT, MĚCHU Z KŮŽE!</string>
+    <string name="voice_phrase_beast">Ztiš se, zvíře!</string>
+    <string name="voice_phrase_motherland">Vlast poslouchá!</string>
+    <string name="voice_phrase_spy">Hlasitý žvanil je dar pro špiony!</string>
+
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_language_title">Jazyk aplikace</string>
+    <string name="settings_language_system">Výchozí jazyk systému</string>
+    <string name="settings_language_hint">Při prvním spuštění aplikace použije jazyk systému. Pokud není podporován, použije se angličtina.</string>
+    <string name="settings_threshold_title">Prahová hodnota upozornění</string>
+    <string name="settings_threshold_hint">Přejetím vyberte úroveň dB pro upozornění.</string>
+    <string name="settings_detection_title">Režim detekce</string>
+    <string name="settings_detection_smart">Chytrý hlas</string>
+    <string name="settings_detection_simple">Jednoduché dB</string>
+    <string name="settings_detection_smart_hint">Spouští se při trvalém hlasu nad hlukovým pozadím.</string>
+    <string name="settings_detection_simple_hint">Spouští se hned, jak zobrazená hodnota dB překročí práh.</string>
+    <string name="settings_voice_volume_title">Hlasitost hlasu</string>
+    <string name="settings_voice_volume_min">0.0</string>
+    <string name="settings_voice_volume_max">systémové maximum</string>
+    <string name="settings_voice_volume_value">%.2fx</string>
+    <string name="settings_voice_preview">Vyzkoušet hlas</string>
+    <string name="settings_voice_type_title">Hlas TTS</string>
+    <string name="settings_voice_type_default">Výchozí systémový</string>
+    <string name="settings_voice_type_unavailable">Toto zařízení neposkytlo samostatný seznam hlasů TTS.</string>
+    <string name="settings_keep_screen_on">Nechat obrazovku zapnutou</string>
+    <string name="settings_warnings_enabled">Varovné bannery</string>
+    <string name="settings_voice_enabled">Hlasová upozornění</string>
+    <string name="settings_censored_mode">Cenzurovaný režim</string>
+    <string name="settings_rate_app_title">Ohodnotit aplikaci</string>
+    <string name="settings_rate_app_subtitle">Zanechte recenzi na Google Play nebo kontaktujte podporu.</string>
+    <string name="settings_rate_app_action">Ohodnotit aplikaci</string>
+    <string name="review_dialog_title">Líbí se vám Kuzmetr?</string>
+    <string name="review_dialog_positive">Ano, ohodnotit</string>
+    <string name="review_dialog_negative">Kontaktovat podporu</string>
+    <string name="review_dialog_later">Později</string>
+    <string name="support_email_subject">Podpora Kuzmetr</string>
+</resources>

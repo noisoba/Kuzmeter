@@ -5,7 +5,7 @@
     <!-- Permission prompt -->
     <string name="permission_title">Нужен доступ к микрофону</string>
     <string name="permission_explanation">Микрофон используется только для измерения уровня шума. Аудио никуда не записывается и не передаётся.</string>
-    <string name="permission_grant">Разрешить</string>
+    <string name="permission_grant">Разрешить микрофон</string>
 
     <!-- Buttons -->
     <string name="btn_start">Старт</string>
@@ -35,6 +35,9 @@
 
     <!-- Settings -->
     <string name="settings_title">Настройки</string>
+    <string name="settings_language_title">Язык приложения</string>
+    <string name="settings_language_system">По умолчанию из системы</string>
+    <string name="settings_language_hint">При первом запуске приложение берёт язык из системы. Если он не поддерживается, используется английский.</string>
     <string name="settings_threshold_title">Порог предупреждения</string>
     <string name="settings_threshold_hint">Свайпом выбери уровень dB для срабатывания предупреждения.</string>
     <string name="settings_detection_title">Режим определения</string>
@@ -47,7 +50,22 @@
     <string name="settings_voice_volume_max">системный максимум</string>
     <string name="settings_voice_volume_value">%.2fx</string>
     <string name="settings_voice_preview">Проверить голос</string>
+    <string name="settings_voice_type_title">Голос TTS</string>
+    <string name="settings_voice_type_default">Системный по умолчанию</string>
+    <string name="settings_voice_type_unavailable">TTS не отдал список отдельных голосов на этом устройстве.</string>
+    <string name="settings_keep_screen_on">Не гасить экран</string>
     <string name="settings_warnings_enabled">Баннеры предупреждений</string>
     <string name="settings_voice_enabled">Голосовые предупреждения</string>
     <string name="settings_censored_mode">Цензурный режим</string>
+    <string name="paywall_missing_sdk_key">Не настроен Adapty SDK key.</string>
+    <string name="paywall_missing_placement">Не настроен Adapty placement ID.</string>
+    <string name="paywall_loading_error">Не удалось загрузить paywall.</string>
+    <string name="settings_rate_app_title">Оценить приложение</string>
+    <string name="settings_rate_app_subtitle">Оставьте отзыв в Google Play или напишите в поддержку.</string>
+    <string name="settings_rate_app_action">Оценить приложение</string>
+    <string name="review_dialog_title">Вам нравится Kuzmetr?</string>
+    <string name="review_dialog_positive">Да, оценить</string>
+    <string name="review_dialog_negative">Написать в поддержку</string>
+    <string name="review_dialog_later">Позже</string>
+    <string name="support_email_subject">Поддержка Kuzmetr</string>
 </resources>

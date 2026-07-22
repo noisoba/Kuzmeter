@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010631098091",
+    "project_id": "kuzmetr",
+    "storage_bucket": "kuzmetr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010631098091:android:d6e28b44be3e7a1df0c8ae",
+        "android_client_info": {
+          "package_name": "com.kuzma.metr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlCBf2S_zV3tXA08Epuoe1QJwTgHINP-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

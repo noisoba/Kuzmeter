@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Kuzmetr</string>
+    <string name="app_subtitle">Miernik hałasu w czasie rzeczywistym</string>
+
+    <string name="permission_title">Wymagany dostęp do mikrofonu</string>
+    <string name="permission_explanation">Używamy mikrofonu tylko do pomiaru hałasu otoczenia. Dźwięk nigdy nie jest nagrywany ani nigdzie wysyłany.</string>
+    <string name="permission_grant">Zezwól na mikrofon</string>
+
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+
+    <string name="stat_min">Min</string>
+    <string name="stat_avg">Śr</string>
+    <string name="stat_max">Max</string>
+
+    <string name="zone_safe">Cicho</string>
+    <string name="zone_moderate">Umiarkowanie</string>
+    <string name="zone_loud">Głośno</string>
+    <string name="zone_danger">Niebezpiecznie</string>
+
+    <string name="warning_overlay_text">CISZEJ!</string>
+    <string name="warning_overlay_text_spy">OJCZYZNA\nSŁUCHA</string>
+    <string name="voice_phrase_quiet">CISZEJ!</string>
+    <string name="voice_phrase_quiet_damn">PRZYCISZ SIĘ!</string>
+    <string name="voice_phrase_tires">CISZEJ! Szelest przejeżdżających opon!</string>
+    <string name="voice_phrase_meatbag">PRZESTAŃ DRZEĆ SIĘ, MIĘSNY WORKU!</string>
+    <string name="voice_phrase_beast">Uspokój się, zwierzę!</string>
+    <string name="voice_phrase_motherland">Ojczyzna słucha!</string>
+    <string name="voice_phrase_spy">Gaduła to skarb dla szpiegów!</string>
+
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_language_title">Język aplikacji</string>
+    <string name="settings_language_system">Domyślny język systemu</string>
+    <string name="settings_language_hint">Przy pierwszym uruchomieniu aplikacja używa języka systemu. Jeśli nie jest obsługiwany, używany jest angielski.</string>
+    <string name="settings_threshold_title">Próg ostrzeżenia</string>
+    <string name="settings_threshold_hint">Przesuń, aby wybrać poziom dB dla ostrzeżeń.</string>
+    <string name="settings_detection_title">Tryb wykrywania</string>
+    <string name="settings_detection_smart">Inteligentny głos</string>
+    <string name="settings_detection_simple">Proste dB</string>
+    <string name="settings_detection_smart_hint">Uruchamia się przy utrzymującym się głosie ponad tłem.</string>
+    <string name="settings_detection_simple_hint">Uruchamia się natychmiast, gdy pokazane dB przekroczy próg.</string>
+    <string name="settings_voice_volume_title">Głośność głosu</string>
+    <string name="settings_voice_volume_min">0.0</string>
+    <string name="settings_voice_volume_max">maksimum systemowe</string>
+    <string name="settings_voice_volume_value">%.2fx</string>
+    <string name="settings_voice_preview">Sprawdź głos</string>
+    <string name="settings_voice_type_title">Głos TTS</string>
+    <string name="settings_voice_type_default">Domyślny systemowy</string>
+    <string name="settings_voice_type_unavailable">To urządzenie nie udostępniło osobnej listy głosów TTS.</string>
+    <string name="settings_keep_screen_on">Nie wygaszaj ekranu</string>
+    <string name="settings_warnings_enabled">Banery ostrzegawcze</string>
+    <string name="settings_voice_enabled">Ostrzeżenia głosowe</string>
+    <string name="settings_censored_mode">Tryb ocenzurowany</string>
+    <string name="settings_rate_app_title">Oceń aplikację</string>
+    <string name="settings_rate_app_subtitle">Zostaw opinię w Google Play lub skontaktuj się ze wsparciem.</string>
+    <string name="settings_rate_app_action">Oceń aplikację</string>
+    <string name="review_dialog_title">Czy podoba Ci się Kuzmetr?</string>
+    <string name="review_dialog_positive">Tak, oceń</string>
+    <string name="review_dialog_negative">Kontakt ze wsparciem</string>
+    <string name="review_dialog_later">Później</string>
+    <string name="support_email_subject">Wsparcie Kuzmetr</string>
+</resources>
