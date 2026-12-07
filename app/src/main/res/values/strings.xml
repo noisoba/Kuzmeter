@@ -60,6 +60,7 @@
     <string name="paywall_missing_sdk_key">Adapty SDK key is not configured.</string>
     <string name="paywall_missing_placement">Adapty placement ID is not configured.</string>
     <string name="paywall_loading_error">Could not load the paywall.</string>
+    <string name="premium_purchases_paused">New Premium purchases are temporarily unavailable.</string>
     <string name="settings_rate_app_title">Rate app</string>
     <string name="settings_rate_app_subtitle">Leave a review in Google Play or contact support.</string>
     <string name="settings_rate_app_action">Rate app</string>

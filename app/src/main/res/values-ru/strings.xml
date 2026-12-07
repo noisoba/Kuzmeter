@@ -60,6 +60,7 @@
     <string name="paywall_missing_sdk_key">Не настроен Adapty SDK key.</string>
     <string name="paywall_missing_placement">Не настроен Adapty placement ID.</string>
     <string name="paywall_loading_error">Не удалось загрузить paywall.</string>
+    <string name="premium_purchases_paused">Новые покупки премиума временно недоступны.</string>
     <string name="settings_rate_app_title">Оценить приложение</string>
     <string name="settings_rate_app_subtitle">Оставьте отзыв в Google Play или напишите в поддержку.</string>
     <string name="settings_rate_app_action">Оценить приложение</string>

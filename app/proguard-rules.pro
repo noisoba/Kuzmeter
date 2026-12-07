@@ -19,6 +19,3 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
-# Adapty uses billing 7.x API removed in 8+ — suppress missing class warnings
--dontwarn com.android.billingclient.api.QueryPurchaseHistoryParams$Builder
--dontwarn com.android.billingclient.api.QueryPurchaseHistoryParams

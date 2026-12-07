@@ -39,8 +39,9 @@ android {
         applicationId = "com.kuzma.metr"
         minSdk = 31
         targetSdk = 36
-        versionCode = 11
-        versionName = "1.1.0"
+        versionCode = 12
+        versionName = "1.1.1"
+        buildConfigField("boolean", "PREMIUM_PURCHASES_ENABLED", "false")
         buildConfigField("String", "ADAPTY_SDK_KEY", "\"$adaptySdkKey\"")
         buildConfigField("String", "ADAPTY_PAYWALL_PLACEMENT_ID", "\"$adaptyPlacementId\"")
 
@@ -103,8 +104,6 @@ tasks.matching { it.name == "bundleRelease" }.configureEach {
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(platform(libs.adapty.bom))
-    // Force billing 9.0.0 — Adapty transitively pulls 7.0.0 which is deprecated
-    implementation(libs.billing)
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.analytics)
     implementation(libs.firebase.crashlytics)

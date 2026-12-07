@@ -162,9 +162,15 @@ fun MainScreen(
     LaunchedEffect(Unit) {
         if (BuildConfig.ADAPTY_SDK_KEY.isBlank()) return@LaunchedEffect
         Adapty.getProfile { result ->
-            if (result is AdaptyResult.Success) {
-                val premiumActive = result.value.accessLevels.values.any { it.isActive }
-                scope.launch { settingsRepository.setPremiumUnlocked(premiumActive) }
+            if (result is AdaptyResult.Success && result.value.accessLevels.values.any { it.isActive }) {
+                scope.launch { settingsRepository.setPremiumUnlocked(true) }
+            } else {
+                Adapty.restorePurchases { restored ->
+                    if (restored is AdaptyResult.Success) {
+                        val premiumActive = restored.value.accessLevels.values.any { it.isActive }
+                        scope.launch { settingsRepository.setPremiumUnlocked(premiumActive) }
+                    }
+                }
             }
         }
     }
@@ -222,6 +228,10 @@ fun MainScreen(
     }
 
     fun openPaywall() {
+        if (!BuildConfig.PREMIUM_PURCHASES_ENABLED) {
+            Toast.makeText(context, R.string.premium_purchases_paused, Toast.LENGTH_SHORT).show()
+            return
+        }
         if (BuildConfig.ADAPTY_SDK_KEY.isBlank()) {
             Toast.makeText(context, context.getString(R.string.paywall_missing_sdk_key), Toast.LENGTH_SHORT).show()
             return
@@ -300,7 +310,7 @@ fun MainScreen(
                     peakLevel = audioLevel,
                     contentPadding = contentPadding,
                     viewModel = viewModel,
-                    showBeerButton = !settings.premiumUnlocked,
+                    showBeerButton = BuildConfig.PREMIUM_PURCHASES_ENABLED && !settings.premiumUnlocked,
                     isCompact = isCompact,
                     isLandscape = isLandscape,
                     onBeerClick = ::openPaywall,
