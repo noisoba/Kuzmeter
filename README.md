@@ -1,75 +1,41 @@
-# Kuzzzmometer
+# Kuzmetr
 
-Android-шумомер с тёмным неоновым интерфейсом и предупреждением о превышении безопасного уровня шума. Реализация ТЗ из [`TZ.md`](./TZ.md).
+Шумомер для Android. Показывает уровень шума в реальном времени и предупреждает голосом или баннером, когда становится слишком громко.
 
-## Что уже сделано (MVP)
+**[Предложить идею](https://github.com/noisoba/Kuzmeter/issues/new?template=01-idea.yml)** · **[Сообщить об ошибке](https://github.com/noisoba/Kuzmeter/issues/new?template=02-bug.yml)** · [Все обращения](https://github.com/noisoba/Kuzmeter/issues)
 
-- Захват микрофона (`AudioRecord`, PCM 16-bit, 44.1 кГц).
-- Расчёт уровня в dB по RMS, экспоненциальное сглаживание.
-- Современный круговой неоновый gauge-индикатор с цветовыми зонами и пульсацией при опасном уровне.
-- Главный экран: gauge, мини-статистика Min/Avg/Max, кнопка Старт/Стоп.
-- Экран запроса разрешения на микрофон.
-- Баннер предупреждения при превышении 80 dB (с троттлингом 8 секунд).
-- Адаптивная вёрстка: телефон/планшет, портрет/ландшафт.
-- Локализация русский / английский.
-- Только тёмная тема (по требованию ТЗ).
-- Корректная пауза измерения при сворачивании / блокировке экрана.
+Если похожая идея уже есть, поставьте 👍 или напишите в комментариях, как вы будете пользоваться этой функцией. Все обращения публичны. Не прикладывайте записи разговоров и скриншоты с личными данными.
 
-## Стек
+**English** · Kuzmetr is a sound level meter for Android with voice and on-screen alerts. [Suggest a feature](https://github.com/noisoba/Kuzmeter/issues/new?template=01-idea.yml) or [report a bug](https://github.com/noisoba/Kuzmeter/issues/new?template=02-bug.yml). All posts are public. Please leave out personal details and audio recordings.
 
-- Kotlin 2.2 + Jetpack Compose (Compose BOM 2026.02.01).
-- Material 3 + `material3-window-size-class` для адаптивной вёрстки.
-- Coroutines + `StateFlow` + `ViewModel`.
-- Lifecycle 2.8 (`collectAsStateWithLifecycle`, `viewModelScope`).
-- Min SDK 26, Target/Compile SDK 36.
+## Как работают предупреждения
 
-## Структура исходников
+- **Простой dB** срабатывает, когда уровень шума превышает заданный порог.
+- **Умный голос** учитывает фоновый шум и реагирует на продолжительную громкую речь.
 
-```
-app/src/main/java/com/kuzam/kuzzzmometer/
-├── MainActivity.kt           # ComponentActivity, hosts MainScreen
-├── audio/
-│   └── NoiseMeter.kt         # AudioRecord + RMS + dB + smoothing
-├── domain/
-│   ├── NoiseZone.kt          # Зоны и пороги (включая 80 dB)
-│   └── NoiseSample.kt        # Модель замера
-├── ui/
-│   ├── components/
-│   │   ├── NoiseGauge.kt     # Главный круговой виджет (Canvas + glow + pulse)
-│   │   ├── StartStopButton.kt
-│   │   ├── StatRow.kt        # Min / Avg / Max
-│   │   ├── WarningBanner.kt  # Тревожный баннер
-│   │   ├── PermissionPrompt.kt
-│   │   └── Glyphs.kt         # MicGlyph и WarningGlyph (рисуем сами)
-│   ├── main/
-│   │   ├── MainScreen.kt     # Раскладка для портрета и ландшафта
-│   │   └── MainViewModel.kt  # Логика состояния и предупреждений
-│   └── theme/                # Палитра, темы, типографика (тёмный неон)
-└── res/
-    ├── values/strings.xml    # English (default)
-    └── values-ru/strings.xml # Русский
-```
+В настройках можно выбрать порог, голос и громкость предупреждений. На главном экране видны текущий уровень шума, спектр и статистика за сеанс.
+
+Показания ориентировочные. Чувствительность микрофона зависит от устройства.
 
 ## Сборка и запуск
 
-1. Открыть проект в Android Studio (Hedgehog или новее).
-2. Дать Gradle синхронизировать зависимости.
-3. Запустить на устройстве или эмуляторе с Android 8.0+ (API 26+).
-4. При первом запуске разрешить доступ к микрофону.
+1. Откройте проект в Android Studio и дождитесь синхронизации Gradle.
+2. Запустите сборку `debug` на устройстве с Android 12 (API 31) или новее.
+3. Разрешите доступ к микрофону. Для проверки измерений лучше использовать реальный телефон.
 
-> **Важно:** в эмуляторе микрофон может быть заглушён или эмулировать тишину. Для адекватной проверки используйте реальное устройство.
+Для сборки из корня проекта используйте `./gradlew assembleDebug`, для запуска модульных тестов — `./gradlew testDebugUnitTest`.
 
-## Калибровка
+## Исходный код
 
-Микрофоны разных Android-устройств не калиброваны и сильно отличаются. Текущая реализация считает «сырые» dB по RMS PCM-сэмплов и не применяет A-взвешивание. Класс `NoiseMeter` поддерживает калибровочный сдвиг `calibrationOffsetDb` — при необходимости подбирается эмпирически и подключается через настройки (запланировано на v1.1).
+Приложение написано на Kotlin с Jetpack Compose и Material 3. Настройки хранятся в DataStore.
 
-## План развития (v1.1+)
+- [NoiseMeter.kt](app/src/main/java/com/kuzma/metr/audio/NoiseMeter.kt) — получение звука через AudioRecord, расчёт уровня и сглаживание показаний.
+- [NoiseAnalyzer.kt](app/src/main/java/com/kuzma/metr/domain/NoiseAnalyzer.kt) — анализ голоса на фоне окружающего шума.
+- [MainScreen.kt](app/src/main/java/com/kuzma/metr/ui/main/MainScreen.kt) — индикатор, спектр и статистика.
+- [SettingsScreen.kt](app/src/main/java/com/kuzma/metr/ui/settings/SettingsScreen.kt) — управление предупреждениями и языком приложения.
 
-- A-взвешивание (dBA) — цифровой фильтр поверх RMS.
-- Экран настроек с порогом, вибрацией и калибровкой.
-- График изменения уровня шума за сессию (только в памяти).
-- Экран справки с примерами уровней (шёпот, разговор, метро, концерт).
+Первоначальные требования описаны в [ТЗ](TZ.md) и [ТЗ для версии 1.1](TZ-v1.1.md).
 
-## Приватность
+## Обработка звука
 
-Аудиоданные обрабатываются только в реальном времени для расчёта уровня. Запись и передача звука не производятся. Сетевые обращения отсутствуют — приложение полностью офлайн.
+Шумомер обрабатывает звук на устройстве в реальном времени и не сохраняет аудиозаписи. В проект подключены Firebase Analytics, Crashlytics и Remote Config.

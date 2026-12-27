@@ -1,0 +1,23 @@
+name: Предложить идею / Suggest a feature
+description: Что стоит добавить или изменить в Kuzmetr? / What would you like to see in Kuzmetr?
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Это публичное обсуждение. Не указывайте личные данные.
+        This discussion is public. Please leave out personal information.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Что добавить или изменить? / What would you change?
+      placeholder: |
+        Например, добавить таймер, чтобы измерение само завершалось через 10 минут.
+        For example, add a timer that stops the measurement after 10 minutes.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Когда это пригодится? / When would this help?
+      description: Расскажите, какую задачу вы хотите решить. / Tell us what you are trying to do.
